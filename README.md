@@ -60,19 +60,6 @@ To run the Jupyter Notebook locally, ensure you have Python 3 installed along wi
 pip install numpy scipy jupyter
 ```
 
-### Usage
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/your-repository-name.git
-   cd your-repository-name
-   ```
-2. Open the presentation `Final.pptx` to review the mathematical derivations.
-3. Launch Jupyter Notebook to explore and run the code:
-   ```bash
-   jupyter notebook
-   ```
-
 ---
 
 ## 📊 Sample Output
